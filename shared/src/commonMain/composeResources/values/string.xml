@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+
+<resources>
+    <string name="welcome">BEM VINDO</string>
+    <string name="back">DE VOLTA</string>
+    <string name="signin">Entrar</string>
+    <string name="signup">Criar Conta</string>
+    <string name="group">GRUPO</string>
+    <string name="austin">AUSTIN</string>
+    <string name="email_placeholder">Email</string>
+    <string name="password_placeholder">Password</string>
+    <string name="username_placeholder">Username</string>
+    <string name="ou">Ou</string>
+    <string name="sign_with_google">Entrar com Google</string>
+    <string name="discover">DESCUBRA</string>
+    <string name="unique_experiences">EXPERIÊNCIAS ÚNICAS</string>
+    <string name="lounge_policy">A compra é pessoal e intransferível. O titular deve permanecer no evento durante a utilização do Lounge. . É proibida a venda, cessão ou transferência para terceiros. Cancelamentos até 1h antes da abertura da casa: reembolso de 100%. Após esse prazo: 50%. O uso indevido do Lounge ou dos benefícios pode resultar em bloqueio definitivo do UNI PASS.</string>
+</resources>
